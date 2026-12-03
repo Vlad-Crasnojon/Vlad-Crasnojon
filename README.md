@@ -58,7 +58,6 @@ I'm a full-stack developer who **designs, builds and ships** production-grade we
 ### Let's connect
 
 <p align="center">
-  <a href="mailto:vcrasnojon73@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-vcrasnojon73%40gmail.com?logo=gmail&logoColor=white&color=a5b4fc&style=flat-square"></a>
   <a href="https://www.linkedin.com/in/crasnojon/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-crasnojon?logo=linkedin&logoColor=white&color=8b5cf6&style=flat-square"></a>
   <a href="https://github.com/Vlad-Crasnojon"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-Vlad--Crasnojon?logo=github&logoColor=white&color=a5b4fc&style=flat-square"></a>
   <a href="https://vlad-crasnojon.github.io/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-live?logo=githubpages&logoColor=white&color=8b5cf6&style=flat-square"></a>
