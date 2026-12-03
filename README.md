@@ -47,18 +47,12 @@ I'm a full-stack developer who **designs, builds and ships** production-grade we
 ### 📈 GitHub stats
 
 <p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=Vlad-Crasnojon&show_icons=true&count_private=true&title_color=a5b4fc&icon_color=8b5cf6&text_color=c9d1d9&bg_color=0d1117&hide_border=true" alt="Vlad-Crasnojon's GitHub stats">
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vlad-Crasnojon&layout=compact&langs_count=6&title_color=a5b4fc&icon_color=8b5cf6&text_color=c9d1d9&bg_color=0d1117&hide_border=true" alt="top languages">
+  <img height="180" src="https://github-stats-extended.vercel.app/api?username=Vlad-Crasnojon&show_icons=true&count_private=true&title_color=a5b4fc&icon_color=8b5cf6&text_color=c9d1d9&bg_color=0d1117&hide_border=true" alt="Vlad-Crasnojon's GitHub stats">
+  <img height="180" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Vlad-Crasnojon&layout=compact&langs_count=6&title_color=a5b4fc&icon_color=8b5cf6&text_color=c9d1d9&bg_color=0d1117&hide_border=true" alt="top languages">
 </p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=Vlad-Crasnojon&hide_border=true&background=0d1117&ring=8b5cf6&fire=8b5cf6&currStreakNum=a5b4fc&currStreakLabel=c9d1d9&sideNums=c9d1d9&sideLabels=c9d1d9&dates=c9d1d9" alt="GitHub streak">
-</p>
-
-### 🏆 GitHub trophies
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Vlad-Crasnojon&theme=onedark&no-frame=true&column=7&margin-w=10" alt="GitHub trophies">
 </p>
 
 ### 🐍 Contribution graph
