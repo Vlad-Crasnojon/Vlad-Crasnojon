@@ -12,37 +12,17 @@ I'm a full-stack developer who **designs, builds and ships** production-grade we
 
 ### 🛠️ Tech stack
 
-**Languages**
-<br>
-<img alt="Python" src="https://img.shields.io/static/v1?label=&message=Python&color=a5b4fc&style=flat-square">
-<img alt="TypeScript" src="https://img.shields.io/static/v1?label=&message=TypeScript&color=a5b4fc&style=flat-square">
-<img alt="JavaScript" src="https://img.shields.io/static/v1?label=&message=JavaScript&color=a5b4fc&style=flat-square">
-<img alt="SQL" src="https://img.shields.io/static/v1?label=&message=SQL&color=a5b4fc&style=flat-square">
-
-**Backend**
-<br>
-<img alt="Django" src="https://img.shields.io/static/v1?label=&message=Django&color=8b5cf6&style=flat-square">
-<img alt="FastAPI" src="https://img.shields.io/static/v1?label=&message=FastAPI&color=8b5cf6&style=flat-square">
-<img alt="REST APIs" src="https://img.shields.io/static/v1?label=&message=REST%20APIs&color=8b5cf6&style=flat-square">
-
-**Frontend**
-<br>
-<img alt="Angular" src="https://img.shields.io/static/v1?label=&message=Angular&color=a5b4fc&style=flat-square">
-<img alt="React" src="https://img.shields.io/static/v1?label=&message=React&color=a5b4fc&style=flat-square">
-<img alt="Next.js" src="https://img.shields.io/static/v1?label=&message=Next.js&color=a5b4fc&style=flat-square">
-
-**AI &amp; Data**
-<br>
-<img alt="Gemini" src="https://img.shields.io/static/v1?label=&message=Gemini&color=8b5cf6&style=flat-square">
-<img alt="spaCy" src="https://img.shields.io/static/v1?label=&message=spaCy&color=8b5cf6&style=flat-square">
-<img alt="Fashion-CLIP" src="https://img.shields.io/static/v1?label=&message=Fashion-CLIP&color=8b5cf6&style=flat-square">
-
-**DevOps &amp; Data stores**
-<br>
-<img alt="Docker" src="https://img.shields.io/static/v1?label=&message=Docker&color=a5b4fc&style=flat-square">
-<img alt="PostgreSQL" src="https://img.shields.io/static/v1?label=&message=PostgreSQL&color=a5b4fc&style=flat-square">
-<img alt="Redis" src="https://img.shields.io/static/v1?label=&message=Redis&color=a5b4fc&style=flat-square">
-<img alt="Celery" src="https://img.shields.io/static/v1?label=&message=Celery&color=a5b4fc&style=flat-square">
+<p align="center">
+  <img alt="Python" src="https://img.shields.io/static/v1?label=&message=Python&color=a5b4fc&style=flat-square">
+  <img alt="TypeScript" src="https://img.shields.io/static/v1?label=&message=TypeScript&color=8b5cf6&style=flat-square">
+  <img alt="Django" src="https://img.shields.io/static/v1?label=&message=Django&color=a5b4fc&style=flat-square">
+  <img alt="FastAPI" src="https://img.shields.io/static/v1?label=&message=FastAPI&color=8b5cf6&style=flat-square">
+  <img alt="Angular" src="https://img.shields.io/static/v1?label=&message=Angular&color=a5b4fc&style=flat-square">
+  <img alt="Next.js" src="https://img.shields.io/static/v1?label=&message=Next.js&color=8b5cf6&style=flat-square">
+  <img alt="Gemini" src="https://img.shields.io/static/v1?label=&message=Gemini&color=a5b4fc&style=flat-square">
+  <img alt="Docker" src="https://img.shields.io/static/v1?label=&message=Docker&color=8b5cf6&style=flat-square">
+  <img alt="PostgreSQL" src="https://img.shields.io/static/v1?label=&message=PostgreSQL&color=a5b4fc&style=flat-square">
+</p>
 
 ### 📈 GitHub stats
 
